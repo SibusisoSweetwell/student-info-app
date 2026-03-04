@@ -1,60 +1,103 @@
 # Student Info Card App
 
-TPG316C Unit One Tutorial — Building a Student Info Card
+**TPG316C Unit One Tutorial** — Building a "Student Info Card"  
+A complete Flutter guide covering **LO1 – LO9**.
 
-## Learning Objectives Covered
+---
+
+## Unit One Learning Objectives
 
 | LO | Description |
 |----|-------------|
-| LO1 | Set Up a New Flutter Project |
-| LO2 | Implement Material Widgets |
-| LO3 | Use a Scaffold for Basic Layout |
-| LO4 | Stateful vs Stateless Widgets |
-| LO5 | Extract Widgets for Clean Code |
-| LO6 | Manage State with setState() |
-| LO7 | Build Responsive Layouts |
-| LO8 | Apply Themes |
-| LO9 | Push to GitHub & Pull Updates |
+| LO 1 | Set Up a New Flutter Project |
+| LO 2 | Implement Material Widgets |
+| LO 3 | Use a Scaffold for Basic Layout |
+| LO 4 | Stateful vs Stateless Widgets |
+| LO 5 | Extract Widgets for Clean Code |
+| LO 6 | Manage State with `setState()` |
+| LO 7 | Build Responsive Layouts |
+| LO 8 | Apply Themes |
+| LO 9 | Push to GitHub & Pull Updates |
 
-## Screenshots
+---
 
-### LO1 Outcome (No Scaffold — Placeholder)
-![LO1 Outcome](docs/screenshots/lo1_no_scaffold.png)
+## App Progression Screenshots
 
-### LO3 Outcome (With Scaffold)
-![LO3 With Scaffold](docs/screenshots/lo3_with_scaffold.png)
+### Figure 1 — Material vs Cupertino Design
+![Material vs Cupertino](assets/images/fig1_material_vs_cupertino.png)
 
-### LO5 Widget to Extract
-![Widget to Extract](docs/screenshots/lo5_widget_to_extract.png)
+> LO 2: Material Design (Google) uses blue buttons, shadows, and rounded corners. Cupertino (Apple) uses white/grey, flat design, and sharp edges.
 
-### LO6 Subject Changed After Button Clicked
-![Subject Changed](docs/screenshots/lo6_subject_changed.png)
+---
 
-### LO8 Global Theme Applied
-![Global Theme](docs/screenshots/lo8_global_theme.png)
+### Figure 2 — LO 2: No Scaffold (Placeholder)
+![No Scaffold](assets/images/fig2_placeholder_no_scaffold.png)
 
-### Material vs Cupertino
-![Material vs Cupertino](docs/screenshots/material_vs_cupertino.png)
+> Without a `Scaffold`, the app shows a grey crosshatch `Placeholder()` widget — just a temporary screen.
 
-### Project Structure
-![Project Structure](docs/screenshots/project_structure.png)
+---
 
-## Getting Started
+### Figure 3 — LO 3: Scaffold Applied
+![Scaffold Applied](assets/images/fig3_lo3_scaffold.png)
 
-```bash
-flutter pub get
-flutter run -d windows
+> After adding `Scaffold` with an `AppBar`, `body`, `FloatingActionButton`, and `BottomNavigationBar`, the app has a proper screen structure.
+
+---
+
+### Figure 4 — LO 4: Stateful Widget
+![Stateful Widget](assets/images/fig4_lo4_stateful_widget.png)
+
+> Converting `MyHomePage` to a `StatefulWidget` allows state variables (`studentName`, `favoriteSubject`) to be stored and shown on screen.
+
+---
+
+### Figure 5 — LO 5: Widget to Extract
+![Widget to Extract](assets/images/fig5_lo5_widget_to_extract.png)
+
+> The `StudentInfoCard` (highlighted in red) is the code to extract into its own `StatelessWidget` for clean, reusable code.
+
+---
+
+### Figure 6 — LO 6: setState() in Action
+![setState in Action](assets/images/fig6_lo6_change_subject.png)
+
+> Pressing the **Change Subject** button calls `setState()`, cycling through subjects using the modulo operator: `subjectIndex = (subjectIndex + 1) % subjects.length`.
+
+---
+
+### Figure 7 — LO 8: Global Theme Applied
+![Global Theme](assets/images/fig7_lo8_global_theme.png)
+
+> Setting `primarySwatch: Colors.orange` in `ThemeData` applies an orange colour globally to the `AppBar`, `ElevatedButton`, and `FloatingActionButton`.
+
+---
+
+## Project Structure
+
+```
+student_info_app/
+├── lib/
+│   └── main.dart          ← All app code lives here
+├── assets/
+│   └── images/            ← Tutorial screenshots
+├── pubspec.yaml
+└── README.md
 ```
 
-## Getting Started
+## Running the App
 
-This project is a starting point for a Flutter application.
+```bash
+flutter run -d windows   # Windows desktop
+flutter run -d chrome    # Web browser
+flutter run              # Connected Android/iOS device
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Requirements
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter SDK
+- VS Code with Flutter extension
+- Git + GitHub account
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+*TPG316C — Unit 1 | Student Info Card App*
